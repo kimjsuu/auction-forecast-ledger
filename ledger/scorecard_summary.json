@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "code": "bid_sim v0.5-own-20261123",
  "note": "headline·headline_own·by_*는 effective=1(기일 전날까지 적은 마지막 행)만. headline_own은 그중 새 판(own) 행만. 당일 행은 by_lead에 따로, 정정으로 대체된 행은 superseded에 따로",
  "corrections": [
@@ -23,16 +23,16 @@
   }
  ],
  "all_including_sameday": {
-  "n": 27989,
+  "n": 28006,
   "n_sold": 5692,
-  "n_fail": 20315,
+  "n_fail": 20332,
   "n_changed": 1970,
   "n_unknown": 0,
   "sale_rate": 21.9,
   "change_rate": 7.0,
   "outcomes": {
    "매각": 5704,
-   "유찰": 20315,
+   "유찰": 20332,
    "변경": 1970
   },
   "err_med": 9.0,
@@ -46,16 +46,16 @@
   "width80_pct": 31.4
  },
  "headline": {
-  "n": 26103,
+  "n": 26120,
   "n_sold": 5271,
-  "n_fail": 18875,
+  "n_fail": 18892,
   "n_changed": 1947,
   "n_unknown": 0,
   "sale_rate": 21.8,
   "change_rate": 7.5,
   "outcomes": {
    "매각": 5281,
-   "유찰": 18875,
+   "유찰": 18892,
    "변경": 1947
   },
   "err_med": 8.4,
@@ -69,9 +69,9 @@
   "width80_pct": 31.7
  },
  "superseded": {
-  "n": 27283,
+  "n": 27300,
   "n_sold": 6424,
-  "n_fail": 18980,
+  "n_fail": 18997,
   "n_changed": 1864,
   "n_unknown": 0,
   "sale_rate": 25.3,
@@ -79,7 +79,7 @@
   "outcomes": {
    "변경": 1864,
    "매각": 6439,
-   "유찰": 18980
+   "유찰": 18997
   },
   "err_med": 15.6,
   "err_mean": 20.8,
@@ -174,15 +174,15 @@
    "width80_pct": 33.9
   },
   "상가·근린": {
-   "n": 4932,
+   "n": 4933,
    "n_sold": 786,
-   "n_fail": 3618,
+   "n_fail": 3619,
    "n_changed": 528,
    "n_unknown": 0,
    "sale_rate": 17.8,
    "change_rate": 10.7,
    "outcomes": {
-    "유찰": 3618,
+    "유찰": 3619,
     "매각": 786,
     "변경": 528
    },
@@ -220,15 +220,15 @@
    "width80_pct": 27.4
   },
   "오피스텔": {
-   "n": 2564,
+   "n": 2577,
    "n_sold": 587,
-   "n_fail": 1759,
+   "n_fail": 1772,
    "n_changed": 218,
    "n_unknown": 0,
-   "sale_rate": 25.0,
+   "sale_rate": 24.9,
    "change_rate": 8.5,
    "outcomes": {
-    "유찰": 1759,
+    "유찰": 1772,
     "변경": 218,
     "매각": 587
    },
@@ -243,15 +243,15 @@
    "width80_pct": 25.4
   },
   "토지": {
-   "n": 7092,
+   "n": 7095,
    "n_sold": 983,
-   "n_fail": 5538,
+   "n_fail": 5541,
    "n_changed": 563,
    "n_unknown": 0,
    "sale_rate": 15.1,
    "change_rate": 7.9,
    "outcomes": {
-    "유찰": 5538,
+    "유찰": 5541,
     "매각": 991,
     "변경": 563
    },
@@ -429,15 +429,15 @@
    "width80_pct": 31.6
   },
   "부산광역시": {
-   "n": 1987,
+   "n": 2004,
    "n_sold": 394,
-   "n_fail": 1358,
+   "n_fail": 1375,
    "n_changed": 235,
    "n_unknown": 0,
-   "sale_rate": 22.5,
-   "change_rate": 11.8,
+   "sale_rate": 22.3,
+   "change_rate": 11.7,
    "outcomes": {
-    "유찰": 1358,
+    "유찰": 1375,
     "매각": 394,
     "변경": 235
    },
@@ -661,16 +661,16 @@
  },
  "by_month": {
   "202611": {
-   "n": 26103,
+   "n": 26120,
    "n_sold": 5271,
-   "n_fail": 18875,
+   "n_fail": 18892,
    "n_changed": 1947,
    "n_unknown": 0,
    "sale_rate": 21.8,
    "change_rate": 7.5,
    "outcomes": {
     "매각": 5281,
-    "유찰": 18875,
+    "유찰": 18892,
     "변경": 1947
    },
    "err_med": 8.4,
@@ -847,16 +847,16 @@
    "width80_pct": 34.9
   },
   "30:1": {
-   "n": 5622,
+   "n": 5632,
    "n_sold": 1216,
-   "n_fail": 4006,
+   "n_fail": 4016,
    "n_changed": 400,
    "n_unknown": 0,
-   "sale_rate": 23.3,
+   "sale_rate": 23.2,
    "change_rate": 7.1,
    "outcomes": {
     "매각": 1216,
-    "유찰": 4006,
+    "유찰": 4016,
     "변경": 400
    },
    "err_med": 7.1,
@@ -870,16 +870,16 @@
    "width80_pct": 27.5
   },
   "30:2": {
-   "n": 3701,
+   "n": 3706,
    "n_sold": 1262,
-   "n_fail": 2141,
+   "n_fail": 2146,
    "n_changed": 297,
    "n_unknown": 0,
-   "sale_rate": 37.1,
+   "sale_rate": 37.0,
    "change_rate": 8.0,
    "outcomes": {
     "매각": 1263,
-    "유찰": 2141,
+    "유찰": 2146,
     "변경": 297
    },
    "err_med": 8.0,
@@ -893,15 +893,15 @@
    "width80_pct": 30.8
   },
   "30:3": {
-   "n": 2172,
+   "n": 2173,
    "n_sold": 752,
-   "n_fail": 1126,
+   "n_fail": 1127,
    "n_changed": 290,
    "n_unknown": 0,
    "sale_rate": 40.0,
-   "change_rate": 13.4,
+   "change_rate": 13.3,
    "outcomes": {
-    "유찰": 1126,
+    "유찰": 1127,
     "매각": 756,
     "변경": 290
    },
@@ -916,15 +916,15 @@
    "width80_pct": 37.0
   },
   "30:4": {
-   "n": 1210,
+   "n": 1211,
    "n_sold": 352,
-   "n_fail": 731,
+   "n_fail": 732,
    "n_changed": 126,
    "n_unknown": 0,
    "sale_rate": 32.5,
    "change_rate": 10.4,
    "outcomes": {
-    "유찰": 731,
+    "유찰": 732,
     "변경": 126,
     "매각": 353
    },
@@ -1102,15 +1102,15 @@
  },
  "by_flag": {
   "깃발 없음": {
-   "n": 13787,
+   "n": 13802,
    "n_sold": 2716,
-   "n_fail": 9930,
+   "n_fail": 9945,
    "n_changed": 1141,
    "n_unknown": 0,
    "sale_rate": 21.5,
    "change_rate": 8.3,
    "outcomes": {
-    "유찰": 9930,
+    "유찰": 9945,
     "매각": 2716,
     "변경": 1141
    },
@@ -1125,16 +1125,16 @@
    "width80_pct": 31.8
   },
   "깃발 있음": {
-   "n": 12316,
+   "n": 12318,
    "n_sold": 2555,
-   "n_fail": 8945,
+   "n_fail": 8947,
    "n_changed": 806,
    "n_unknown": 0,
    "sale_rate": 22.2,
    "change_rate": 6.5,
    "outcomes": {
     "매각": 2565,
-    "유찰": 8945,
+    "유찰": 8947,
     "변경": 806
    },
    "err_med": 8.0,
@@ -1208,16 +1208,16 @@
    "width80_pct": 33.7
   },
   "l3": {
-   "n": 9271,
+   "n": 9288,
    "n_sold": 2757,
-   "n_fail": 5742,
+   "n_fail": 5759,
    "n_changed": 766,
    "n_unknown": 0,
    "sale_rate": 32.4,
-   "change_rate": 8.3,
+   "change_rate": 8.2,
    "outcomes": {
     "매각": 2763,
-    "유찰": 5742,
+    "유찰": 5759,
     "변경": 766
    },
    "err_med": 8.3,
@@ -1233,16 +1233,16 @@
  },
  "by_display": {
   "hide": {
-   "n": 3945,
+   "n": 3946,
    "n_sold": 721,
-   "n_fail": 2919,
+   "n_fail": 2920,
    "n_changed": 303,
    "n_unknown": 0,
    "sale_rate": 19.8,
    "change_rate": 7.7,
    "outcomes": {
     "매각": 723,
-    "유찰": 2919,
+    "유찰": 2920,
     "변경": 303
    },
    "err_med": 9.2,
@@ -1256,15 +1256,15 @@
    "width80_pct": 36.1
   },
   "show": {
-   "n": 22158,
+   "n": 22174,
    "n_sold": 4550,
-   "n_fail": 15956,
+   "n_fail": 15972,
    "n_changed": 1644,
    "n_unknown": 0,
    "sale_rate": 22.2,
    "change_rate": 7.4,
    "outcomes": {
-    "유찰": 15956,
+    "유찰": 15972,
     "매각": 4558,
     "변경": 1644
    },
@@ -1281,15 +1281,15 @@
  },
  "by_price_src": {
   "infer": {
-   "n": 3619,
+   "n": 3636,
    "n_sold": 551,
-   "n_fail": 2570,
+   "n_fail": 2587,
    "n_changed": 496,
    "n_unknown": 0,
-   "sale_rate": 17.7,
-   "change_rate": 13.7,
+   "sale_rate": 17.6,
+   "change_rate": 13.6,
    "outcomes": {
-    "유찰": 2570,
+    "유찰": 2587,
     "매각": 553,
     "변경": 496
    },
@@ -1352,16 +1352,16 @@
  },
  "by_lead": {
   "D-1~7": {
-   "n": 16471,
+   "n": 16488,
    "n_sold": 3415,
-   "n_fail": 12056,
+   "n_fail": 12073,
    "n_changed": 991,
    "n_unknown": 0,
-   "sale_rate": 22.1,
+   "sale_rate": 22.0,
    "change_rate": 6.0,
    "outcomes": {
     "매각": 3424,
-    "유찰": 12056,
+    "유찰": 12073,
     "변경": 991
    },
    "err_med": 8.3,
@@ -1423,16 +1423,16 @@
  },
  "by_version": {
   "bid_sim v0-20261103": {
-   "n": 17953,
+   "n": 17970,
    "n_sold": 3717,
-   "n_fail": 13113,
+   "n_fail": 13130,
    "n_changed": 1112,
    "n_unknown": 0,
    "sale_rate": 22.1,
    "change_rate": 6.2,
    "outcomes": {
     "매각": 3728,
-    "유찰": 13113,
+    "유찰": 13130,
     "변경": 1112
    },
    "err_med": 29.2,
@@ -1469,9 +1469,9 @@
    "width80_pct": 30.1
   },
   "bid_sim v0.3-20261104+tab20261104.1208845e": {
-   "n": 10913,
+   "n": 10930,
    "n_sold": 3160,
-   "n_fail": 6961,
+   "n_fail": 6978,
    "n_changed": 784,
    "n_unknown": 0,
    "sale_rate": 31.2,
@@ -1479,7 +1479,7 @@
    "outcomes": {
     "변경": 784,
     "매각": 3168,
-    "유찰": 6961
+    "유찰": 6978
    },
    "err_med": 7.7,
    "err_mean": 9.2,
